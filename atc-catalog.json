@@ -1,0 +1,5026 @@
+{
+  "source": "Extracted from the BIR Alphalist Data Entry and Validation v7.4 installer supplied by the user; known later ATC additions noted from BIR advisories through 2025-11-18.",
+  "entries": [
+    {
+      "code": "DD920",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DE910",
+      "types": [
+        "ES"
+      ],
+      "forms": [
+        "XC"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DE920",
+      "types": [
+        "ET"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DI900",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "DEFAULT INCOME TAX",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "DM900",
+      "types": [
+        "MC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DM910",
+      "types": [
+        "RF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DN010",
+      "types": [
+        "DN"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DP900",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DP901",
+      "types": [
+        "ST"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DP902",
+      "types": [
+        "SO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS010",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS100",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS101",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS102",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS103",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS104",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS105",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS106",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS107",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS108",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS109",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS110",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS111",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS112",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS113",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS114",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS115",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS116",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS117",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS118",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS119",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS120",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS121",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS122",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS123",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DS124",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DT900",
+      "types": [
+        "TR"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DV900",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW910",
+      "types": [
+        "WC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW920",
+      "types": [
+        "WR"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW930",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW940",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW941",
+      "types": [
+        "WW"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW950",
+      "types": [
+        "WB"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DW960",
+      "types": [
+        "WO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DX910",
+      "types": [
+        "XV"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DX920",
+      "types": [
+        "XS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "DX930",
+      "types": [
+        "XF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EC900",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "ED910",
+      "types": [
+        "DN"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "ED920",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EE910",
+      "types": [
+        "ES"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EE920",
+      "types": [
+        "ET"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EI900",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "EXCESS INCOME TAX",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "EM910",
+      "types": [
+        "RF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EP900",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EP901",
+      "types": [
+        "ST"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EP902",
+      "types": [
+        "SO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "ES010",
+      "types": [
+        "ES"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "ET900",
+      "types": [
+        "TR"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EV900",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW910",
+      "types": [
+        "WC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW920",
+      "types": [
+        "WR",
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW930",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW940",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW941",
+      "types": [
+        "WW"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW950",
+      "types": [
+        "WB"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EW960",
+      "types": [
+        "WO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EX910",
+      "types": [
+        "XV"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EX920",
+      "types": [
+        "XS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "EX930",
+      "types": [
+        "XF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP010",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "FINES & PEN.- ON TAX ON INCOME",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "FP020",
+      "types": [
+        "TR"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP030",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP040",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP041",
+      "types": [
+        "ST"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP042",
+      "types": [
+        "ST",
+        "SO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP050",
+      "types": [
+        "XV"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP051",
+      "types": [
+        "XS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP060",
+      "types": [
+        "DS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP070",
+      "types": [
+        "MC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP071",
+      "types": [
+        "ET"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP100",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP110",
+      "types": [
+        "WC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP120",
+      "types": [
+        "WR",
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP130",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP140",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP141",
+      "types": [
+        "WW"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP150",
+      "types": [
+        "WB"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP160",
+      "types": [
+        "ES"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP170",
+      "types": [
+        "DN"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP180",
+      "types": [
+        "WO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP190",
+      "types": [
+        "RF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "FP930",
+      "types": [
+        "XF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "IC010",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INCOME TAX- ORDINARY DOMESTIC CORP.",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC011",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "NON-STOCK NON-PROFIT ORGANIZATION",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC020",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "PARTNERSHIP IN TRADE INCOME TAX",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC021",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PROFNL FEES PAID TO GEN PROF PARTNRSHIPS (EXCEPT TO PARTNRSHP OF MED)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC030",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "PRIVATE EDUC INST, STOCK OR NON STOCK",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC031",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "NON STOCK, NON PROFIT HOSPITALS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC040",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "GOVT OWNED OR CONTROLLED CORP",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC041",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "NATL & LOC GOVT UNITS (FOR PROPRIETARY ACTVTIES) EXCEPT PUBS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC050",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INCOME TAX - MUTUAL LIFE INSURANCE COMPANIES",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC055",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "MINIMUM CORPORATE INCOME TAX",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC060",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INCOME TAX -FCDU",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC070",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "ORDINARY RESIDENT FOREIGN CORP.",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC080",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "RFC -INTERNATIONAL CARRIERS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC090",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "FOREIGN MUTUAL LIFE INSURANCE CO.",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC100",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "FOREIGN OBU/FCDU",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC101",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "REGIONAL OPERATING HEADQUARTERS OF MULTINATIONAL COMP",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC110",
+      "types": [
+        "CS",
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "IC120",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PRIZES REGARDLESS OF AMOUNT",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC130",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "RENT - PERSONAL PROPERTY REGARDLESS OF AMOUNT (CORPORATE)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC140",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PREMIUM AND ANNUITY - (CORPORATE PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC150",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "OTHERS (SPECIFY) - (CORPORATE PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC160",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "TRANSPO CONTR (CORPORATE) CARRIAGE OF GOODS AND MERCHDSE BELOW P2000",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC170",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "INTEREST - (CORPORATE PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC190",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "OFFSHORE BANKING UNITS (OBUS)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC191",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "FOREIGN CURRENCY DEPOSIT UNITS (FCDUS)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC370",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "ON IMPROPERLY ACCUMULATED EARNINGS TAX",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "IC420",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "II010",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INCOME FROM COMP. ANDBUS./PROF",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II011",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "PURE COMPENSATION INCOME -CITIZENS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II012",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "RESIDENT ALIEN - PURE BUSINESS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II013",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "ESTATES AND TRUST -MIXED INCOME",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II020",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "NRC INCOME",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II030",
+      "types": [
+        "CS"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "II040",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "II050",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "RENT FOR REAL PROPERTY BELOW P500 MONTH (USED IN BUSINESS)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II051",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "RENT - PERSONAL PROPERTY REGARDLESS OF  AMOUNT (INDIVIDUAL)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II060",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PREMIUM AND ANNUITY - (INDIVIDUAL PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II070",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PENSIONS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II080",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "OTHERS (SPECIFY) - (INDIVIDUAL PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II090",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "TRANSPO CONTR (INDIVIDUAL)  CARRIAGE OF GOODS AND MERCHDSE BELOW 2,000",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II110",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "INTEREST - (INDIVIDUAL PAYEES)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II120",
+      "types": [
+        "IT"
+      ],
+      "forms": [
+        "2304"
+      ],
+      "description": "PRIZES AMOUNTING TO: 10,000 OR LESS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II130",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "PARTNERS DISTRIB SHARE OF NET INC OF GEN PARTNERSHIP",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "II420",
+      "types": [
+        "IT",
+        "CG"
+      ],
+      "forms": [],
+      "description": "CGT ON SALE OF REAL PROPERTY (CAPITAL ASSETS) FOR INDIV",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC010",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "TAX AMNESTY ON INCOME (INDIVIDUAL)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC011",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INDIVIDUAL TAXPAYERS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC020",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "TAX AMNESTY ON INCOME (CORPORATE)",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC021",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "CORPORATE TAXPAYERS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC030",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "COMP. PYMTS ON DELQNT. ACCOUNTS & DISP. ASSESSMENTS",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC031",
+      "types": [
+        "MC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC040",
+      "types": [
+        "IT"
+      ],
+      "forms": [],
+      "description": "INCOME FROM FORFEITED PROPERTIES",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "MC050",
+      "types": [
+        "ES"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC060",
+      "types": [
+        "ET"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC090",
+      "types": [
+        "RF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC180",
+      "types": [
+        "RF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC190",
+      "types": [
+        "TR"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC200",
+      "types": [
+        "MC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "MC210",
+      "types": [
+        "MC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "NT010",
+      "types": [
+        "NT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "OT010",
+      "types": [
+        "SL",
+        "QP"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "OT011",
+      "types": [
+        "SL"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "OT012",
+      "types": [
+        "SL"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT010",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT020",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT030",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT040",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT041",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT060",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT070",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT080",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT090",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT100",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT101",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT102",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT103",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT110",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT111",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT112",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT120",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT130",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT131",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT140",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT150",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT160",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT170",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT180",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT190",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT200",
+      "types": [
+        "ST"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT201",
+      "types": [
+        "SO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT202",
+      "types": [
+        "SO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "PT320",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "Gaming Tax",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "RS010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "RS100",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB100",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB101",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB102",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB103",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB104",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB105",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB106",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB107",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB108",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB109",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB110",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB111",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB112",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB113",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB114",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VB115",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VC010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VD010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VE010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VH010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VI010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM020",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM030",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM040",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM050",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VM100",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VP100",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VP101",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VP102",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VQ010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VS010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "VT010",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB010",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB020",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB030",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on carriers and keepers of garages",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB040",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Franchise Tax on  Gas and Water Utilities",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WB050",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Franchise Tax  on radio & TV broadcasting companies whose annual gross receipts does not exceed P10M & who are not VAT registered taxpayers",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB060",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB070",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on life insurance premiums",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WB080",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Persons exempt from VAT under Sec. 109(v) (creditable)-Government Withholding Agent",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB082",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Persons exempt from VAT under Section 109v (creditable) - Private Withholding Agent",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB084",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Persons exempt from VAT under Section 109v (final)",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB090",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on overseas dispatch, message or conversation originating from the Philippines",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WB101",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB102",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Banks and Non-Bank Financial Intermediaries Performing Quasi-Banking Functions.   On dividends and equity shares and net income of subsidiaries",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "WB103",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Banks and Non-Bank Financial Intermediaries Performing Quasi-Banking Functions.   On royalties, rentals of property, real or personal, profits  from exchange and all other items treated as gross income under the Code",
+      "baseRate": "7.000"
+    },
+    {
+      "code": "WB104",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Banks and Non-Bank Financial Intermediaries Perfoming Quasi-Banking Functions.  On the net trading gains within the taxable year on foreign currency, debt securities, derivatives, and other similar financial instruments",
+      "baseRate": "7.000"
+    },
+    {
+      "code": "WB108",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Other Non-Banks Financial Intermediaries Not Performing Quasi-Banking Functions.  On interest, commissions and discounts from lending activities as well as income from financial leasing, on the basis of the remaining maturities of instrument f",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WB109",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Other Non-Banks Financial Intermediaries Not Performing Quasi-Banking Functions.  On interest, commissions and discounts from lending activities as well as income from financial leasing, on the basis of the remaining maturities of instrument f",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WB110",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Other Non-Banks Financial Intermediaries Not Performing Quasi-Banking Functions.  On all other items treated as gross income under the Code",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WB111",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB112",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB120",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Business Tax on Agents of foreign insurance co. - insurance agents",
+      "baseRate": "4.000"
+    },
+    {
+      "code": "WB121",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Business Tax on Agents of foreign insurance co. - owner of the property",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WB130",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on International Carriers",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WB140",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on cockpits",
+      "baseRate": "18.000"
+    },
+    {
+      "code": "WB150",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on cabarets, night and day clubs",
+      "baseRate": "18.000"
+    },
+    {
+      "code": "WB160",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on boxing exhibitions",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WB170",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on professional basketball games",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WB180",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on jai-alai  & race tracks",
+      "baseRate": "30.000"
+    },
+    {
+      "code": "WB191",
+      "types": [
+        "WW",
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB192",
+      "types": [
+        "WW",
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB193",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB194",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB200",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on sale, barter or exchange  of shares of stocks listed and traded through the Local Stock Exchange",
+      "baseRate": "0.600"
+    },
+    {
+      "code": "WB201",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on shares of stock sold or exchanged  through initial and secondary public offering -  Not over 25%",
+      "baseRate": "4.000"
+    },
+    {
+      "code": "WB202",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on shares of stock sold or exchanged  through initial and secondary public offering -  Over 25% but not exceeding 33 1/3%",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WB203",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on shares of stock sold or exchanged  through initial and secondary public offering -  Over 33 1/3%",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WB206",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB207",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB208",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB210",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB301",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Banks and Non-Bank Financial Internediaries Performing Quasi-Banking Functions.  On interest, commissions and discounts from lending  activities as well as income from financial leasing,  on the  basis of remaining maturities of instruments fr",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WB302",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WB303",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "Tax on Banks and Non-Bank Financial Intermediaries Performing Quasi-Banking Functions.   On interest, commissions and discounts from lending  activities as well as income from financial leasing,  on the  basis of remaining maturities of instruments f",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WB304",
+      "types": [
+        "WG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC010",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professionals/ talent fees paid to juridical  persons -  If the current year’s gross income is  P720,000 and below",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC011",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professionals/ talent fees paid to juridical  persons -  If the current year’s gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC020",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Professional entertainers such as, but not limited to actors and actresses, singers, lyricists, composers, emcees - If gross income for the current year did not exceed P 720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC021",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Professional entertainers such as, but not limited to actors and actresses, singers, lyricists, composers, emcees - - If gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC030",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Professional athletes including basketball players, pelotaris and jockeys - If gross income for the current year did not exceed P 720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC031",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Professional athletes including basketball players, pelotaris and jockeys -  - If gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC040",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "All directors and producers involved in movies, stage, radio, television and musical productions - If gross income for the current year did not exceed P 720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC041",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "All directors and producers involved in movies, stage, radio, television and musical productions - If gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC050",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1601-E/230"
+      ],
+      "description": "Management and technical consultants paid to juridical person -  If the current year’s gross income is P 720,000 and below",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC051",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1601-E/230"
+      ],
+      "description": "Management and technical consultants paid to juridical person -  If the currents year’s gross income  exceeds  P720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC060",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Business and bookkeeping agents and agencies - If gross income for the current year did not exceed P 720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC061",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/2"
+      ],
+      "description": "Business and bookkeeping agents and agencies - If gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC070",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Insurance agents and insurance adjusters - If gross income for the current year did not exceed P 720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC071",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Insurance agents and insurance adjusters - If gross income exceeds P 720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC090",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC100",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Rentals-  real/personal properties, poles, satellites & transmission facilities,  billiboards  - Corporate",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC103",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/23"
+      ],
+      "description": "Gross commission or service fees of custom, insurance, stock, real estate, immigration and commercial brokers & fees of agents of professional entertainers - if gross income did not exceed 720,000- Corporate",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC110",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Cinematographic film rentals  - Corporate",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC120",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments to prime contractors/sub-contractors - Corporate",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WC139",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "Gross commission or service fees of custom, insurance, stock, real estate, immigration and commercial brokers & fees of agents of professional entertainers - if gross income for the current year did not exceed P720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC140",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Gross commission or service fees of custom, insurance, stock, real estate, immigration and commercial brokers & fees of agents of professional entertainers - if gross income exceeds 720,000- Corporate",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC141",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC150",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/23"
+      ],
+      "description": "Professional fees paid to medical practitioners (inc.doctors of medicine doctors of veterinary sciences & dentists) by hospitals & clinics or paid directly by Health Maintenance Org (HMOs) &/or similar est - If gross income exceeds P720K",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC151",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/23"
+      ],
+      "description": "Professional fees paid to medical practitioners (inc.doctors of medicine doctors of veterinary sciences & dentists) by hospitals & clinics or paid directly by Health Maintenance Org (HMOs) &/or similar est - If gross income for the current yr < P720K",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC154",
+      "types": [
+        "WO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC156",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payments made by credit card companies - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC157",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made by the government to its local/resident suppliers of services - Corporate",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WC158",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payment made by top withholding agents to their local/resident supplier of goods other than those covered by other rates of withholding tax -  Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC160",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payment made by top withholding agents to their local/resident supplier of services other than those covered by other rates of withholding tax  - Corporate",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WC161",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From bank deposits - Savings/Time - Corporate",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC162",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From Treasury Bills and Other Government Securities - Corporate",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC163",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From deposit substitutes, trusts funds and other similar arrangements - Corporate",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC170",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On foreign currency deposits Resident - Corporate",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC180",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Interest on foreign loans payable to non-resident foreign corporations (NRFCs)",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC190",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Interest and other income payments on foreign currency transactions/loans payable to OBUs",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC191",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Interest and other income payments on foreign currency transactions/loans payable to FCDUs",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC210",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC212",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Cash dividend payment by domestic corporation to Non-Resident Foreign Corporations",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WC213",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Property dividend payment by domestic corporation to Non-Resident Foreign Corporations",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WC220",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC222",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Cash dividend payment by domestic corporation to Non-Resident Foreign Corporations whose countries allowed tax deemed paid credit (subject to tax sparing rule)",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC223",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Property dividend payment by domestic corporation to Non-Resident Foreign Corporations whose countries allowed tax deemed paid credit (subject to tax sparing rule)",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC230",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On other payments to non-resident foreign  corporations (NRFCs)",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WC250",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "All kinds of royalty payments to domestic and resident foreign corporation",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC270",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC271",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC280",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Branch profit remittances by all  corporations except PEZA/SBMA/CDA registered",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC290",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On gross rentals, lease and charter fees derived by non-resident owner or lessor of foreign vessels",
+      "baseRate": "4.500"
+    },
+    {
+      "code": "WC300",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On the gross rentals, lease and charter fees derived by non-resident lessor of aircraft, machineries and other equipment",
+      "baseRate": "7.500"
+    },
+    {
+      "code": "WC310",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On payments to oil exploration service contractors and subcontractors (OESS) - Corporate (non-resident foreign corporation engage in trade or business)",
+      "baseRate": "8.000"
+    },
+    {
+      "code": "WC340",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On payments to foreign corporate cinematographic film  owners, lessors or distributors",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WC390",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On interest payments to taxpayers enjoying preferential tax rates (i.e. PEZA Registered Enterprises)",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC410",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/230"
+      ],
+      "description": "Informer's cash reward paid to juridical persons",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC420",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC440",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On interest income from long-term deposit in the form of savings trust funds, deposit substitutes which was pre-terminated by the holder before the 5th year - corporate",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WC515",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Commission, rebates, discounts and other similar considerations paid/granted to independent & exclusive distributors, medical/technical & sales representatives & marketing agents and sub-agents of multi-level marketing  companies - Corporate",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC516",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Commission, rebates, discounts & other similar considerations pd/granted to indepndnt & exclusive sales reps & mkting agents & sub-agents of multi-level mrktng co. inc. multilevel mrkting co.-if gross income exceeds P720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC535",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payments made by pre-need companies to funeral parlors - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC540",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Tolling fee paid to refineries - Corporate",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC555",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2308"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of P500,000 or less - Corporation",
+      "baseRate": "1.500"
+    },
+    {
+      "code": "WC556",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of more than P500,000 but not more than P2M  - Corporation",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WC557",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of more than P2M  - Corporation",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC558",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is not habitually engaged in real estate business  - Corporation",
+      "baseRate": "6.000"
+    },
+    {
+      "code": "WC610",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made to suppliers of Agricultural products  - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC630",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments on purchases of minerals, mineral products & quarry resources - Corporate",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC632",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments on purchases of gold by Bangko Sentral ng Pilipinas (BSP) from gold miners/suppliers under PD 1899, as amended by R.A. No. 7076- Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC640",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made by the government to its local/resident suppliers of goods  - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC650",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1601-E/230"
+      ],
+      "description": "On gross amount of refund given by Meralco to customers with active contracts as classified by Meralco - Corporate",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC651",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1601-E/230"
+      ],
+      "description": "On gross amount of refund given by Meralco to customers with terminated contracts as classified by Meralco - Corporate",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC660",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETHER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - RESIDENTIAL AND GENERAL SERVICE CUSTOMERS WHOSE MONTHLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS C",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC661",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETHER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - NON - RESIDENTIAL CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS CLASSIFIED BY ME",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC662",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETHEER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - RESIDENTIAL AND GENERAL SERVICE CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS C",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC663",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETHER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED CUSTOMER'S BILLING - NON - RESIDENTIAL CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS CLASSIFIED BY OTHER ELEC",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC670",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC672",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC680",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "INCOME PAYMENTS MADE BY POLITICAL PARTIES AND CANDIDATES OF LOCAL AND NATIONAL ELECTIONS OF ALL THEIR CAMPAIGN EXPENDITURES, AND INCOME PAYMENTS MADE BY INDIVIDUALS OR JURIDICAL PERSONS FOR THEIR PURCHASES OF GOODS AND SERVICES INTENDED TO BE GIVEN A",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WC690",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/23"
+      ],
+      "description": "Income payments received by Real Estate Investment Trust (REIT)",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC700",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "Cash or property dividend paid by a Real Estate Investment Trust (REIT) - Corporate",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WC710",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601E/2307"
+      ],
+      "description": "INTEREST INCOME DERIVED FROM ANY OTHER DEBT INSTRUMENTS NOT WITHIN THE COVERAGE OF DEPOSIT SUBSTITUTES",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC720",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1601-E/23"
+      ],
+      "description": "Income payments on locally produced raw sugar - Corporation",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC730",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC740",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC750",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC760",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WC770",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "Income payments made by joint ventures, whether incorporated or not, taxable or non-taxable, to their local/resident supplier of goods. - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC780",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "Income payments made by joint ventures, whether incorporated or not, taxable or non-taxable, to their local/resident supplier of services. - Corporate",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WC790",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "On the share of each co-venturer/member from the net income of the joint venture/consortium not taxable as corporation prior to actual or constructive distribution thereof.",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WC810",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Final franchise tax on payments to non-resident foreign corporation suppliers of PAGCOR related to gaming operations. See BIR Tax Advisory dated March 14, 2025.",
+      "baseRate": null,
+      "sourceNote": "BIR 2025 patch; confirm rate from certificate and current BIR reference."
+    },
+    {
+      "code": "WC820",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "On one-half (1/2) of the gross remittances by e-marketplace operators to the sellers/merchants for the goods or services sold/paid through their platform/facility - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC830",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "On one-half (1/2) of the gross remittances by digital financial services providers to the sellers/merchants for the goods or services sold/paid through their platform/facility - Corporate",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WC840",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of motor vehicles, parts and accessories (Corporation).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WC850",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of medicine and pharmaceutical products (Corporation).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WC860",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of solid or liquid fuels and related products (Corporation).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WE100",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WF320",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "AA"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WF330",
+      "types": [
+        "WE",
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "AA",
+        "1603/2306"
+      ],
+      "description": "Payment of fringe benefits to Non-Resident Alien Not Engaged in Trade or Business (NRAETB)",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WF360",
+      "types": [
+        "WE",
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "AA",
+        "1603/2306"
+      ],
+      "description": "Employees other than rank and file (Fringe Benefit Tax)  based on the grossed up monetary value",
+      "baseRate": "35.000"
+    },
+    {
+      "code": "WI010",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professionals (Lawyers, CPAs, Engineers, etc.)- If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI011",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professional (Lawyers, CPAs, Engineers, etc) - If gross Income is more than P3M or VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI020",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professional entertainers, such as, but not limited to, actors and actresses, singers, lyricist, composers, emcees - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI021",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professional entertainers such as, but not limited to actors & actresses, singers, lyricists, composers, emcees - If gross Income is more than P3M or VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI030",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professional athletes, including basketball players, pelotaris and jockeys - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI031",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Professional athletes including basketball players, pelotaris and jockeys - If gross income is more than P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI040",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "All directors and producers involved in movies, stage, radio, television and musical productions - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI041",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "All directors and producers involved in movies, stage, radio, television and musical productions - If gross income is more than P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI050",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Management and technical consultants - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI051",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Management and technical consultants - If gross income is more than P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI060",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Business and bookkeeping agents and agencies - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI061",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Business and bookkeeping agents and agencies - If gross income is more that P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI070",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Insurance agents and insurance adjusters - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI071",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Insurance agents and insurance adjusters - If gross income is more than P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI080",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Other recipients of talent fees - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI081",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Other recipients of talent fees - If gross income is more than P3M or VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI090",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Fees of directors who are not employees of the company - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI091",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Fees of directors who are not employees of the company - If gross income is more than P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI100",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Rentals-  real/personal properties, poles, satellites & transmission facilities, billboards  - Individual",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI110",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Cinematographic film rentals  - Individual",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI120",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments to prime contractors/sub-contractors - Individual",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WI130",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income distribution to beneficiaries of estates and trusts",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI139",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Gross commission or service fees of custom, insurance, stock, real estate, immigration and commercial brokers & fees of agents of professional entertainers - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI140",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Gross commission or service fees of custom, insurance, stock, real estate, immigration and commercial brokers & fees of agents of professional entertainers - If gross income is more than P3M or VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI141",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI142",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI150",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/23"
+      ],
+      "description": "Payments for medical/dental/veterinary services thru Hospitals/ Clinics/Health Maintenance Organizations,  including direct payments to service providers - If gross income > P3M of VAT Registered regardless of amount",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI151",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payments for medical/dental/veterinary services thru Hospitals/ Clinics/Health Maintenance Organizations,  including direct payments to service providers - If gross income for the current year did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI152",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payment by the general professional partnerships (GPP) to its partners -  If gross income for the current year did not exceed P720,000",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI153",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/23"
+      ],
+      "description": "Payment by the General Professional Partnerships (GPPs) to its partners -  If gross income exceeds P720,000",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI154",
+      "types": [
+        "WO"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI156",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payments made by credit card companies - Individual",
+      "baseRate": "0.500"
+    },
+    {
+      "code": "WI157",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made by the government to its local/resident suppliers of service  - Individual",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WI158",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payment made by top withholding agents to their local/resident supplier of goods other than those covered by other rates of withholding tax - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI159",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Additional  payments to government personnel from importers, shipping and airline companies or their agents for overtime services",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI160",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payment made by top withholding agents to their local/resident supplier of services other than those covered by other rates of withholding tax -  Individual",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WI161",
+      "types": [
+        "WB",
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From bank deposits - Savings/Time - Individual",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI162",
+      "types": [
+        "WB",
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From Treasury Bills and Other Government Securities - Individual",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI163",
+      "types": [
+        "WB",
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "From deposit substitutes, trusts funds and other similar arrangements - Individual",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI170",
+      "types": [
+        "WB",
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On foreign currency deposits Resident - Individual",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI200",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI202",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Cash dividend payments by domestic corporation to citizens and resident aliens",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI203",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Property dividend payments by domestic corporation to citizens and resident aliens",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI224",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Cash dividend payment by domestic corporation to non-resident alien engaged in trade or business (NRAETB)",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI225",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Property  dividend payment by domestic corporation to non-resident alien engaged in trade or business (NRAETB)",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI226",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Share of a NRAETB in the distributable net income after tax of a partnership (except GPP) of which he is a partner, or share in the net income after tax of an association,  joint account, or a joint venture taxable as a corporation of which he is a m",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI240",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Distributive share of individual partners in a taxable partnerships, association,  joint account, or joint venture or consortium",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI250",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "All kinds of royalty payments to citizens, resident aliens and non-resident aliens engaged in trade or business (other than WI 380 and WI 341)",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI260",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On prizes exceeding P10,000 and other winnings paid to individuals",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI310",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On payments to oil exploration service contractors and subcontractors (OESS) - Individual (NRAETB)",
+      "baseRate": "8.000"
+    },
+    {
+      "code": "WI320",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Payments to Filipinos or alien individuals employed by Foreign Petroleum Service Contractors/Subcontractors, Offshore Banking Units and Regional or Area Headquarters and Regional Operating Headquarters of Multinational Companies occupying executive/m",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "WI330",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Payments to NRANETB except on sale of shares in domestic corporation and real property",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WI340",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "On payments to non-resident individual  cinematographic film  owners, lessors or distributors",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WI341",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Royalties paid to NRAETB on cinematographic films and similar works",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WI350",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Final tax on interest or other  payments  upon tax-free covenant bonds, mortgages,  deeds of trust or other obligations under Sec. 57C of the NIRC of 1997",
+      "baseRate": "30.000"
+    },
+    {
+      "code": "WI360",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "AA"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI380",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/23"
+      ],
+      "description": "Royalties paid to citizens, resident aliens and NRAETB on books, other literary works and musical composition",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI390",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI400",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI410",
+      "types": [
+        "WF"
+      ],
+      "forms": [
+        "2306",
+        "F",
+        "1601-F/230"
+      ],
+      "description": "Informer's cash reward paid to individuals",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI420",
+      "types": [
+        "CG"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI440",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On interest income from long-term deposit in the form of savings trust funds, deposit substitutes which was pre-terminated by the holder before the 5th year - individual (Less than 3 years)",
+      "baseRate": "20.000"
+    },
+    {
+      "code": "WI441",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On interest income from long-term deposit in the form of savings trust funds, deposit substitutes which was pre-terminated by the holder before the 5th year - individual (3 years to less than 4 years)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WI442",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2306",
+        "1602/2306"
+      ],
+      "description": "On interest income from long-term deposit in the form of savings trust funds, deposit substitutes which was pre-terminated by the holder before the 5th year - individual ( 4 years to less than 5 years)",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI515",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Commission, rebates, discounts & other similar considerations pd/granted to indepndnt & exclusive sales reps & mkting agents & sub-agents of multi-level marketing co. inc. multilevel mrkting co.- If gross income for the current yr did not exceed P3M",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI516",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Commission, rebates, discounts & other similar considerations pd/granted to indepndnt & exclusive sales reps & mkting agents & sub-agents of multi-level mktng co. inc. multilevel mrkting co.-if gross income > P3M or VAT Registered regardless of amt",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI530",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Gross payments to embalmers by funeral parlors",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI535",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Payments made by pre-need companies to funeral parlors - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI540",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Tolling fee paid to refineries - Individual",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI555",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of P500,000 or less - Individual",
+      "baseRate": "1.500"
+    },
+    {
+      "code": "WI556",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of more than P500,000 but not more than P2M  - Individual",
+      "baseRate": "3.000"
+    },
+    {
+      "code": "WI557",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is habitually engaged in real estate business with a selling price of more than P2M  - Individual",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI558",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1606/2307"
+      ],
+      "description": "Sale, exchange or transfer of real property classified as ordinary assets where the seller/transferor is not habitually engaged in real estate business  - Individual",
+      "baseRate": "6.000"
+    },
+    {
+      "code": "WI610",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made to suppliers of Agricultural products - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI630",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments on purchases of minerals, mineral products & quarry resources - Individual",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI632",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments on purchases of gold by Bangko Sentral ng Pilipinas (BSP) from gold miners/suppliers under PD 1899, as amended by R.A. No. 7076- Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI640",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "Income payments made by the government to its local/resident suppliers of goods - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI650",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "On gross amount of refund given by Meralco to customers with active contracts as classified by Meralco -   Individual",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI651",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "On gross amount of refund given by Meralco to customers with terminated contracts as classified by Meralco - Individual",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI660",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETHER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - RESIDENTIAL AND GENERAL SERVICE CUSTOMERS WHOSE MONTHLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS C",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI661",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTERST ONT HE REFIND OF METER DEPOSIT WHETER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - RESIDENTIAL AND GENERA; SERVICE CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS200 KWH AS CLASS",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI662",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTERESTO N THE REFUND OF METER DEPOSIT WHETHER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - RESIDENTIAL AND GENERAL SERVICE CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS CL",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI663",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "WITHHOLDING ON GROSS AMOUNT OF INTEREST ON THE REFUND OF METER DEPOSIT WHETER PAID DIRECTLY TO THE CUSTOMERS OR APPLIED AGAINST CUSTOMER'S BILLING - NON - RESIDENTIAL CUSTOMERS WHOSE MONTLY ELECTRICITY CONSUMPTION EXCEEDS 200 KWH AS CLASSIFIED BY OTH",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI670",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI672",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI680",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "2307",
+        "1601-E/230"
+      ],
+      "description": "INCOME PAYMENTS MADE BY POLITICAL PARTIES AND CANDIDATES OF LOCAL AND NATIONAL ELECTIONS OF ALL THEIR CAMPAIGN EXPENDITURES, AND INCOME PAYMENTS MADE BY INDIVIDUALS OR JURIDICAL PERSONS FOR THEIR PURCHASES OF GOODS AND SERVICES  INTENDED TO BE GIVEN",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WI700",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "Cash or property dividend paid by a Real Estate Investment Trust (REIT) - Individual",
+      "baseRate": "10.000"
+    },
+    {
+      "code": "WI710",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601E/2307"
+      ],
+      "description": "INTEREST INCOME DERIVED FROM ANY OTHER DEBT INSTRUMENTS NOT WITHIN THE COVERAGE OF DEPOSIT SUBSTITUTES",
+      "baseRate": "15.000"
+    },
+    {
+      "code": "WI720",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/23"
+      ],
+      "description": "Income payments on locally produced raw sugar - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI740",
+      "types": [
+        "WF"
+      ],
+      "forms": [],
+      "description": "Final Withholding Tax on Foreign Nationals Employed by POGO Entities",
+      "baseRate": "25.000"
+    },
+    {
+      "code": "WI750",
+      "types": [
+        "WE",
+        "WF"
+      ],
+      "forms": [],
+      "description": "On gross income earned by foreign nationals or non-Filipino citizens, regardless of their residency, who are employed and assigned in the Philippines by Offshore Gaming Licensee or its Accredited Service Provider",
+      "baseRate": "0.000"
+    },
+    {
+      "code": "WI760",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WI770",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601-E/230"
+      ],
+      "description": "Income payments made by joint ventures, whether incorporated or not, taxable or non-taxable, to their local/resident supplier of goods. - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI780",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "\u0002Income payments made by joint ventures, whether incorporated or not, taxable or non-taxable, to their local/resident supplier of services. - Individual",
+      "baseRate": "2.000"
+    },
+    {
+      "code": "WI820",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "On one-half (1/2) of the gross remittances by e-marketplace operators to the sellers/merchants for the goods or services sold/paid through their platform/facility - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI830",
+      "types": [
+        "WE"
+      ],
+      "forms": [],
+      "description": "On one-half (1/2) of the gross remittances by digital financial services providers to the sellers/merchants for the goods or services sold/paid through their platform/facility - Individual",
+      "baseRate": "1.000"
+    },
+    {
+      "code": "WI840",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of motor vehicles, parts and accessories (Individual).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WI850",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of medicine and pharmaceutical products (Individual).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WI860",
+      "types": [
+        "WE"
+      ],
+      "forms": [
+        "1601EQ"
+      ],
+      "description": "Income payments by top withholding agents to manufacturers and direct importers of solid or liquid fuels and related products (Individual).",
+      "baseRate": "0.500",
+      "sourceNote": "BIR Tax Advisory dated November 18, 2025."
+    },
+    {
+      "code": "WPER",
+      "types": [
+        "PT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WV010",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "FWVAT on payments for purchases of Goods",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WV012",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "VAT Withholding on Purchase of Goods (with waiver of privilege to claim input tax credit (creditable)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV014",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Vat Withholding on Purchase of Goods (with waiver of privilege to claim input tax credit (final)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV020",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "FWVAT on payments for purchases of Services",
+      "baseRate": "5.000"
+    },
+    {
+      "code": "WV022",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2307"
+      ],
+      "description": "VAT Withholding on Purchase of Services (with waiver of privilege to claim input tax credit (creditable)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV024",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "VAT Withholding on Purchase of Services (with waiver of privilege to claim input tax credit (final)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV030",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WV032",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y"
+      ],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WV040",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Lease or use of properties or property rights owned by non-residents (Government Withholding Agent)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV050",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Lease or use of properties or property rights owned by non-residents (Private Withholding Agent)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV060",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Other services rendered in the Philippines by non-residents (Government Withholding Agent)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV070",
+      "types": [
+        "WG"
+      ],
+      "forms": [
+        "2307",
+        "Y",
+        "1600/2306"
+      ],
+      "description": "Other services rendered in the Philippines by non-residents (Private Withholding Agent)",
+      "baseRate": "12.000"
+    },
+    {
+      "code": "WV080",
+      "types": [
+        "WV"
+      ],
+      "forms": [
+        "1600VT"
+      ],
+      "description": "Final withholding VAT on digital services consumed in the Philippines from non-resident digital service providers (private withholding agent).",
+      "baseRate": "12.000",
+      "sourceNote": "BIR Tax Advisory dated June 23, 2025."
+    },
+    {
+      "code": "WVAT",
+      "types": [
+        "VT"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    },
+    {
+      "code": "WW010",
+      "types": [
+        "WC"
+      ],
+      "forms": [],
+      "description": "",
+      "baseRate": null
+    }
+  ]
+}
