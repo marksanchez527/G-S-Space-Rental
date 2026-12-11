@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132a3a">
+  <title>SAWT Desk — BIR Alphalist for Mac</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/atc-catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SAWT Desk home">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">SAWT Desk</span>
+        <span class="brand-divider"></span>
+        <span class="brand-subtitle">BIR ALPHALIST · MAC</span>
+      </a>
+      <div class="top-actions">
+        <span class="offline-pill"><span class="status-dot"></span> This browser only</span>
+        <a class="button button-quiet button-small" href="validator.html">Validate a DAT</a>
+        <button class="button button-quiet button-small" id="backupBtn" type="button">Download backup</button>
+        <button class="button button-quiet button-small" id="restoreBtn" type="button">Restore</button>
+        <input id="restoreInput" type="file" accept=".json,application/json" hidden>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow">SUMMARY ALPHALIST OF WITHHOLDING TAXES</div>
+        <div class="intro-row">
+          <div>
+            <h1>Prepare your SAWT from Forms 2307.</h1>
+            <p class="intro-copy">Enter each withholding agent and ATC line, review the totals, then create the BIR <code>.DAT</code> file on this Mac.</p>
+          </div>
+          <div class="module-stamp">
+            <span class="stamp-label">MODULE</span>
+            <strong>SAWT</strong>
+            <span class="stamp-caption">Form 2307 entries</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="profile-card card">
+        <div class="section-heading">
+          <div>
+            <div class="step-label"><span>01</span> FILING PROFILE</div>
+            <h2>Who is claiming the tax credit?</h2>
+          </div>
+          <div class="saved-state" id="savedState"><span class="status-dot"></span> Saved on this browser</div>
+        </div>
+        <div class="profile-grid">
+          <label class="field">
+            <span>BIR return form</span>
+            <select id="formCode">
+              <option value="1700">1700 — Individual income tax</option>
+              <option value="1701Q">1701Q — Quarterly individual income tax</option>
+              <option value="1701">1701 — Individual income tax</option>
+              <option value="1702Q">1702Q — Quarterly corporate income tax</option>
+              <option value="1702">1702 — Corporate income tax</option>
+              <option value="2550M">2550M — Monthly VAT</option>
+              <option value="2551Q">2551Q — Quarterly percentage tax</option>
+              <option value="2553">2553 — Percentage tax</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Return period month</span>
+            <select id="periodMonth"></select>
+          </label>
+          <label class="field">
+            <span>Year</span>
+            <input id="periodYear" inputmode="numeric" maxlength="4" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Your TIN <b class="required">*</b></span>
+            <input id="taxpayerTin" inputmode="numeric" maxlength="9" placeholder="9 digits" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Your branch code <b class="required">*</b></span>
+            <input id="taxpayerBranch" inputmode="numeric" maxlength="4" placeholder="4 digits" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Your RDO code <b class="required">*</b></span>
+            <input id="taxpayerRdo" inputmode="numeric" maxlength="3" placeholder="3 digits" autocomplete="off">
+          </label>
+          <label class="field field-wide">
+            <span>Registered name <b class="required">*</b></span>
+            <input id="taxpayerRegisteredName" maxlength="50" placeholder="As registered with the BIR" autocomplete="organization">
+          </label>
+          <label class="field">
+            <span>Last name</span>
+            <input id="taxpayerLastName" maxlength="30" autocomplete="family-name">
+          </label>
+          <label class="field">
+            <span>First name</span>
+            <input id="taxpayerFirstName" maxlength="30" autocomplete="given-name">
+          </label>
+          <label class="field">
+            <span>Middle name</span>
+            <input id="taxpayerMiddleName" maxlength="30" autocomplete="additional-name">
+          </label>
+        </div>
+        <div class="profile-footnote">
+          <span class="info-icon">i</span>
+          The profile identifies the taxpayer named in the SAWT header. Each certificate line below identifies a withholding agent.
+        </div>
+      </section>
+
+      <section class="summary-grid" aria-label="Alphalist summary">
+        <article class="metric-card">
+          <span class="metric-label">CERTIFICATE LINES</span>
+          <strong id="metricLines">0</strong>
+          <span class="metric-detail">2307 entries</span>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">WITHHOLDING AGENTS</span>
+          <strong id="metricAgents">0</strong>
+          <span class="metric-detail">Unique TIN and branch</span>
+        </article>
+        <article class="metric-card metric-highlight">
+          <span class="metric-label">INCOME PAYMENT</span>
+          <strong id="metricIncome">₱0.00</strong>
+          <span class="metric-detail">Total tax base entered</span>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">TAX WITHHELD</span>
+          <strong id="metricWithheld">₱0.00</strong>
+          <span class="metric-detail">Total credit entered</span>
+        </article>
+      </section>
+
+      <section class="workspace card">
+        <div class="workspace-heading">
+          <div>
+            <div class="step-label"><span>02</span> CERTIFICATE LINES</div>
+            <h2>Record the details from each 2307.</h2>
+            <p class="section-copy">Enter a separate line for each ATC and rate shown on a certificate. Repeated agent, ATC, and rate combinations are combined in the BIR export.</p>
+          </div>
+          <div class="workspace-actions">
+            <button class="button button-secondary" id="templateBtn" type="button">CSV template</button>
+            <button class="button button-secondary" id="importBtn" type="button">Import CSV</button>
+            <input id="csvInput" type="file" accept=".csv,text/csv" hidden>
+            <button class="button button-primary" id="addEntryBtn" type="button"><span class="plus">＋</span> Add 2307 line</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <span class="count-label"><strong id="entryCount">0</strong> lines</span>
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="searchInput" placeholder="Search agent, ATC, or reference" aria-label="Search certificate lines">
+            </label>
+          </div>
+          <div class="toolbar-right">
+            <label class="sort-label">Sort
+              <select id="sortSelect">
+                <option value="agent">Agent name</option>
+                <option value="atc">ATC code</option>
+                <option value="date">Certificate period</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="entries-table">
+            <thead>
+              <tr>
+                <th>WITHHOLDING AGENT</th>
+                <th>CERTIFICATE</th>
+                <th>ATC / RATE</th>
+                <th class="numeric">INCOME PAYMENT</th>
+                <th class="numeric">TAX WITHHELD</th>
+                <th><span class="sr-only">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="entriesBody"></tbody>
+          </table>
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">2307</div>
+            <h3>Your certificate lines will appear here.</h3>
+            <p>Add the payor, ATC, tax base, and amount withheld from each BIR Form 2307. The app groups matching lines when it builds the DAT file.</p>
+            <button class="button button-primary" id="emptyAddBtn" type="button">Add your first line</button>
+          </div>
+        </div>
+
+        <div class="workspace-footer">
+          <span>Amounts are entered exactly as shown on your source certificates.</span>
+          <button class="text-button danger-text" id="clearBtn" type="button">Clear this workspace</button>
+        </div>
+      </section>
+
+      <section class="export-panel">
+        <div class="export-copy">
+          <div class="step-label step-light"><span>03</span> REVIEW AND EXPORT</div>
+          <h2>Check the entries before creating the file.</h2>
+          <p>Local checks can catch missing or malformed fields. The BIR validation module still needs to confirm a generated file before submission.</p>
+        </div>
+        <div class="export-actions">
+          <button class="button button-light" id="csvExportBtn" type="button">Export CSV</button>
+          <button class="button button-gold" id="datExportBtn" type="button"><span class="download-icon">↓</span> Create BIR DAT</button>
+        </div>
+      </section>
+
+      <section class="validation-card card" id="validationCard" aria-live="polite">
+        <div class="validation-head">
+          <div class="validation-title">
+            <span class="validation-icon" id="validationIcon">✓</span>
+            <div>
+              <strong id="validationTitle">Ready for review</strong>
+              <span id="validationSubtitle">Add your filing profile and certificate lines to check the export.</span>
+            </div>
+          </div>
+          <button class="text-button" id="validateBtn" type="button">Run checks</button>
+        </div>
+        <ul id="validationList" class="validation-list" hidden></ul>
+      </section>
+
+      <footer class="app-footer">
+        <div><strong>SAWT Desk</strong> · Offline Mac edition · Version 1.4</div>
+        <div>Files stay in this browser until you export or back them up.</div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="entryModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <div class="step-label"><span id="modalStep">NEW</span> 2307 CERTIFICATE LINE</div>
+          <h2 id="modalTitle">Add certificate details</h2>
+          <p>Copy the details from the withholding agent and each ATC line on Form 2307.</p>
+        </div>
+        <button class="icon-button" id="closeModalBtn" type="button" aria-label="Close">×</button>
+      </div>
+      <form id="entryForm" novalidate>
+        <div class="modal-body">
+          <div class="form-section">
+            <div class="form-section-title"><span>1</span> Certificate reference</div>
+            <div class="modal-grid">
+              <label class="field">
+                <span>Certificate number <small>For your records</small></span>
+                <input name="reference" maxlength="40" placeholder="Optional">
+              </label>
+              <label class="field">
+                <span>Period covered <small>As printed on Form 2307</small></span>
+                <input name="certificatePeriod" maxlength="30" placeholder="e.g. Jan–Mar 2026">
+              </label>
+              <label class="field field-wide">
+                <span>Nature of income <small>For your records</small></span>
+                <input name="natureOfIncome" maxlength="80" placeholder="Optional description from the certificate">
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title"><span>2</span> Withholding agent</div>
+            <div class="modal-grid">
+              <label class="field">
+                <span>Agent TIN <b class="required">*</b></span>
+                <input name="agentTin" inputmode="numeric" maxlength="9" placeholder="9 digits">
+              </label>
+              <label class="field">
+                <span>Agent branch code <b class="required">*</b></span>
+                <input name="agentBranch" inputmode="numeric" maxlength="4" placeholder="4 digits">
+              </label>
+              <label class="field field-wide">
+                <span>Registered name <b class="required">*</b></span>
+                <input name="agentRegisteredName" maxlength="50" placeholder="Withholding agent name as printed">
+              </label>
+              <label class="field">
+                <span>Last name <small>Individual agent</small></span>
+                <input name="agentLastName" maxlength="30">
+              </label>
+              <label class="field">
+                <span>First name <small>Individual agent</small></span>
+                <input name="agentFirstName" maxlength="30">
+              </label>
+              <label class="field">
+                <span>Middle name <small>Individual agent</small></span>
+                <input name="agentMiddleName" maxlength="30">
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title"><span>3</span> ATC and amounts</div>
+            <div class="modal-grid">
+              <label class="field">
+                <span>ATC code <b class="required">*</b></span>
+                <input name="atcCode" id="atcCodeInput" list="atcOptions" maxlength="5" placeholder="e.g. WC010" autocomplete="off">
+                <datalist id="atcOptions"></datalist>
+                <small class="atc-hint" id="atcHint">Choose from the BIR v7.4 reference list or enter the code shown on your certificate.</small>
+              </label>
+              <label class="field">
+                <span>Tax rate (%) <b class="required">*</b></span>
+                <input name="taxRate" inputmode="decimal" placeholder="e.g. 1.00">
+              </label>
+              <label class="field">
+                <span>Income payment / tax base <b class="required">*</b></span>
+                <input name="incomePayment" inputmode="decimal" placeholder="e.g. 1,000.00">
+              </label>
+              <label class="field">
+                <span>Actual amount withheld <b class="required">*</b></span>
+                <input name="actualWithheld" inputmode="decimal" placeholder="e.g. 10.00">
+              </label>
+            </div>
+            <div class="helper-note">
+              The ATC catalogue comes from the supplied BIR v7.4 installer. Verify the code and rate against the certificate and the latest BIR patch notices.
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="button button-quiet" id="cancelModalBtn" type="button">Cancel</button>
+          <button class="button button-primary" type="submit">Save certificate line</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132a3a">
+  <title>SAWT DAT Validator — BIR Alphalist for Mac</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/atc-catalog.js"></script>
+  <script defer src="validator.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="SAWT Desk home">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">SAWT Desk</span>
+        <span class="brand-divider"></span>
+        <span class="brand-subtitle">DAT VALIDATOR</span>
+      </a>
+      <div class="top-actions">
+        <span class="offline-pill"><span class="status-dot"></span> Runs on this Mac</span>
+        <a class="button button-quiet button-small" href="index.html">Back to SAWT Desk</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow">LOCAL FILE CHECK</div>
+        <div class="intro-row">
+          <div>
+            <h1>Check a SAWT <code>.DAT</code> file.</h1>
+            <p class="intro-copy">Choose a generated or existing SAWT file to check its records, fields, codes, amounts, and control totals on this Mac.</p>
+          </div>
+          <div class="module-stamp">
+            <span class="stamp-label">FILE TYPE</span>
+            <strong>SAWT</strong>
+            <span class="stamp-caption">DAT preflight</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="validator-card card">
+        <div class="validator-card-heading">
+          <div>
+            <div class="step-label"><span>01</span> SELECT A FILE</div>
+            <h2>Choose the SAWT file you want to review.</h2>
+            <p class="section-copy">Your file is read in this browser and is not uploaded or saved by the validator.</p>
+          </div>
+        </div>
+
+        <label class="drop-zone" id="dropZone" for="datFileInput">
+          <span class="drop-zone-icon" aria-hidden="true">↑</span>
+          <strong>Drop a <code>.DAT</code> file here or browse</strong>
+          <span>SAWT plain text files only</span>
+          <input id="datFileInput" type="file" accept=".dat,.DAT,text/plain">
+        </label>
+
+        <div class="validator-file-row" id="fileInfo" hidden>
+          <div>
+            <strong id="fileName"></strong>
+            <span id="fileMeta"></span>
+          </div>
+          <div class="validator-actions">
+            <button class="button button-secondary" id="viewContentBtn" type="button" hidden>View DAT contents</button>
+            <button class="button button-secondary" id="viewReportBtn" type="button" hidden>View report</button>
+            <button class="button button-secondary" id="downloadReportBtn" type="button" hidden>Download report</button>
+            <button class="button button-quiet" id="resetBtn" type="button">Choose another file</button>
+          </div>
+        </div>
+
+        <section class="content-preview-panel" id="datContentPanel" aria-labelledby="datContentTitle" hidden>
+          <div class="content-preview-heading">
+            <div>
+              <strong id="datContentTitle">DAT file contents</strong>
+              <span>Read-only preview of the selected file.</span>
+            </div>
+          </div>
+          <textarea id="datContentView" class="content-preview-view" aria-label="Selected DAT file contents" readonly wrap="off" spellcheck="false"></textarea>
+        </section>
+
+        <section class="content-preview-panel" id="reportContentPanel" aria-labelledby="reportContentTitle" hidden>
+          <div class="content-preview-heading">
+            <div>
+              <strong id="reportContentTitle">Validation report</strong>
+              <span>Read-only preview of the report text available to download.</span>
+            </div>
+          </div>
+          <textarea id="reportContentView" class="content-preview-view" aria-label="Validation report contents" readonly wrap="off" spellcheck="false"></textarea>
+        </section>
+      </section>
+
+      <section class="validation-card card validator-status" id="statusCard" aria-live="polite">
+        <div class="validation-head">
+          <div class="validation-title">
+            <span class="validation-icon" id="statusIcon">i</span>
+            <div>
+              <strong id="statusTitle">Ready to check</strong>
+              <span id="statusSubtitle">Select a SAWT .DAT file to begin.</span>
+            </div>
+          </div>
+          <div class="validator-counts" id="summaryCounts" hidden></div>
+        </div>
+      </section>
+
+      <section class="issues-card card" id="issuesCard" hidden>
+        <div class="issues-heading">
+          <div>
+            <div class="step-label"><span>02</span> FINDINGS</div>
+            <h2>Review each item below.</h2>
+          </div>
+          <label class="issue-filter" for="severityFilter">Show
+            <select id="severityFilter">
+              <option value="all">All findings</option>
+              <option value="error">Errors</option>
+              <option value="warning">Warnings</option>
+            </select>
+          </label>
+        </div>
+        <div class="issues-empty" id="issuesEmpty" hidden>No issues found by these local checks.</div>
+        <div class="issues-table-wrap" id="issuesTableWrap">
+          <table class="issues-table">
+            <thead>
+              <tr><th>LEVEL</th><th>LINE</th><th>FIELD</th><th>FINDING</th></tr>
+            </thead>
+            <tbody id="issuesBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <details class="validator-note card" open>
+        <summary>What these checks cover</summary>
+        <div class="validator-note-copy">
+          <p>The local checks use the SAWT fields and form list in BIR RMC No. 15-2025 Annex A, plus checks visible in the supplied v7.4 SAWT validation form. They check file structure and common field problems. The app does not run BIR's Windows validation program.</p>
+          <p>The references do not fully agree on two details: Annex A gives the header/detail branch code a width of four, while static inspection of the v7.4 SAWT routine checks three; the Annex A control table labels fields differently from that routine's total checks. This preflight follows the four-character Annex A branch width and the v7.4 routine's control-total positions. Use the official BIR validation module as the final check.</p>
+          <p>A passing report means only that no issue was found by these checks. It does not certify the file or confirm BIR acceptance.</p>
+        </div>
+      </details>
+
+      <footer class="app-footer">
+        <div><strong>SAWT Desk</strong> · Offline Mac edition · Local validator</div>
+        <div>The selected file stays in this browser session.</div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
