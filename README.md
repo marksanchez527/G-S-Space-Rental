@@ -13,6 +13,8 @@ SAWT Desk 1.4 is an offline browser app for preparing a Summary Alphalist of Wit
 
 The app is plain HTML, CSS, and JavaScript. It has no server and makes no network requests. Open the file directly; no installer or command line is required.
 
+The ATC catalogue files, `atc-catalog.js` and `atc-catalog.json`, are stored in the same folder as `index.html` and `validator.html`. Keep them together when moving or copying the app folder.
+
 ## What it does
 
 The app stores a filing profile and 2307 lines in this browser, looks up ATCs from the supplied v7.4 installer catalogue, totals entered income payments and tax withheld, and exports a SAWT .DAT file. Rows with the same withholding-agent TIN, branch, name, ATC, and rate are grouped in the DAT output, matching the grouping pattern observed in the supplied v7.4 writer. Certificate number, certificate period, and nature of income remain available in the CSV and JSON backups for review.
